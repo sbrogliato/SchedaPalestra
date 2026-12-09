@@ -184,6 +184,21 @@
   .dot.top.done{ border-color:var(--accent-ink); }
 
   footer{ text-align:center; color:var(--ink-faint); font-size:0.72rem; margin-top:28px; line-height:1.5; }
+
+  .day-intro{
+    background:var(--accent-soft); color:var(--accent-ink); border-radius:var(--radius-md);
+    padding:12px 14px; font-size:0.8rem; line-height:1.45;
+  }
+  .day-intro b{ font-weight:700; }
+  .group-title{
+    display:flex; align-items:baseline; gap:8px; margin-top:8px; padding:0 4px;
+  }
+  .group-title h3{ font-size:1.12rem; font-weight:600; color:var(--ink); }
+  .group-title .tag{
+    font-size:0.68rem; font-weight:700; letter-spacing:0.04em; text-transform:uppercase;
+    color:var(--accent-ink); background:var(--accent); border-radius:99px; padding:2px 8px;
+  }
+  .group-title .sub{ font-size:0.72rem; color:var(--ink-faint); }
 </style>
 </head>
 <body>
@@ -265,6 +280,41 @@
       { name:'Reverse Fly (per spalle)', sets:'3×10–12', rest:'60–75"', weight:'25 kg' },
       { name:'Pushdown con corda', sets:'3×10–12', rest:'60"', weight:'13,75 kg' },
       { name:'Curl al cavo basso', sets:'3×10–12', rest:'60"', weight:'13,75 kg' }
+    ]},
+    { key:'abs', label:'Addominali', focus:'Basso / Medio / Alto',
+      intro:'<b>Il basso addome lavora solo se il bacino si muove.</b> In ogni esercizio per il basso, pensa ad “arrotolare” il bacino verso le costole (retroversione), con la zona lombare sempre schiacciata a terra o contro lo schienale. Sollevare solo le gambe sposta il lavoro sui flessori dell’anca. Il basso è il primo blocco perché è la priorità: lo alleni quando hai più energie.',
+      exercises:[
+      { group:'Addome basso', sub:'priorità', name:'Crunch inverso', sets:'3×12–15', rest:'60"', note:'Sdraiata, ginocchia a 90°: porta le ginocchia verso il petto staccando il bacino da terra. Scendi lentamente (2–3 secondi), senza slancio.' },
+      { group:'Addome basso', name:'Knee Raise alla sedia romana', sets:'3×10–15', rest:'75"', note:'Schiena ben appoggiata allo schienale, porta le ginocchia sopra l’altezza delle anche arrotondando il bacino. Progressione: gambe tese (Leg Raise).' },
+      { group:'Addome basso', name:'Leg Raise a terra', sets:'3×10–12', rest:'60"', note:'Mani sotto i glutei, lombare a terra. Scendi solo fino al punto in cui la schiena resta appoggiata: se si inarca, piega leggermente le ginocchia.' },
+      { group:'Addome basso', name:'Dead Bug', sets:'3×8–10 / lato', rest:'45"', note:'Braccia tese verso il soffitto, ginocchia a 90°. Estendi braccio e gamba opposti espirando, senza staccare la lombare. Lento e controllato.' },
+      { group:'Addome basso', name:'Hollow Body Hold', sets:'3×20–30"', rest:'45"', note:'Lombare incollata a terra, spalle e gambe sollevate. Per facilitarlo, piega le ginocchia o tieni le braccia lungo i fianchi.' },
+      { group:'Addome basso', name:'Flutter Kicks', sets:'3×30"', rest:'45"', note:'Gambe tese a pochi centimetri da terra con piccoli battiti alternati. Mani sotto i glutei, lombare ferma.' },
+      { group:'Addome medio', sub:'core e obliqui', name:'Plank', sets:'3×30–45"', rest:'45"', note:'Gomiti sotto le spalle, glutei contratti e bacino leggermente retroverso: il corpo forma una linea dritta dalla testa ai talloni.' },
+      { group:'Addome medio', name:'Bicycle Crunch', sets:'3×12 / lato', rest:'45"', note:'Porta il gomito verso il ginocchio opposto ruotando il busto, non tirando il collo. Ritmo lento.' },
+      { group:'Addome medio', name:'Side Plank', sets:'2×20–30" / lato', rest:'30"', note:'Appoggio su gomito e piedi (o ginocchia per facilitarlo), anche sollevate e allineate.' },
+      { group:'Addome alto', name:'Crunch al cavo (in ginocchio)', sets:'3×12–15', rest:'60"', weight:'', note:'In ginocchio davanti al cavo alto con la corda dietro la testa: fletti il busto portando i gomiti verso le ginocchia. Le anche restano ferme.' },
+      { group:'Addome alto', name:'Crunch a terra', sets:'3×15', rest:'45"', note:'Piedi a terra, solleva solo le spalle espirando e stringendo l’addome. Mento staccato dal petto.' }
+    ]},
+    { key:'stretch', label:'Stretching', focus:'Sup. / Busto / Inf.',
+      intro:'<b>A fine allenamento o nei giorni di riposo.</b> Tocca ⏱ per far partire il timer di tenuta. Allunga fino a sentire tensione, mai dolore, e respira lentamente: a ogni espirazione cerca di andare un po’ più a fondo. Gli esercizi “/ lato” vanno fatti su entrambi i lati: segna il pallino quando hai finito tutti e due.',
+      exercises:[
+      { group:'Arti superiori', name:'Pettorali allo stipite', sets:'2×30" / lato', hold:'30"', note:'Avambraccio appoggiato allo stipite della porta, gomito all’altezza della spalla. Ruota il busto dalla parte opposta.' },
+      { group:'Arti superiori', name:'Spalla posteriore (braccio incrociato)', sets:'2×30" / lato', hold:'30"', note:'Porta il braccio teso davanti al petto e avvicinalo con l’altro braccio, tenendo la spalla bassa.' },
+      { group:'Arti superiori', name:'Tricipite sopra la testa', sets:'2×30" / lato', hold:'30"', note:'Gomito piegato verso il soffitto, la mano scende dietro la nuca. Con l’altra mano spingi delicatamente il gomito.' },
+      { group:'Arti superiori', name:'Gran dorsale alla spalliera', sets:'2×30" / lato', hold:'30"', note:'Afferra un appoggio all’altezza del petto, spingi le anche indietro e di lato finché non senti allungare il fianco.' },
+      { group:'Arti superiori', name:'Avambracci e polsi', sets:'2×20" / lato', hold:'20"', note:'Braccio teso, palmo prima in alto e poi in basso: tira le dita verso di te con l’altra mano.' },
+      { group:'Busto', name:'Gatto–Mucca', sets:'2×45"', hold:'45"', note:'In quadrupedia, alterna lentamente schiena arrotondata (espira) e schiena inarcata (inspira).' },
+      { group:'Busto', name:'Posizione del bambino', sets:'2×45"', hold:'45"', note:'Glutei sui talloni, braccia distese in avanti. Spostando le mani a destra e a sinistra allunghi anche i fianchi.' },
+      { group:'Busto', name:'Cobra / Sfinge', sets:'2×30"', hold:'30"', note:'A pancia in giù, solleva il petto appoggiandoti sugli avambracci (sfinge) o a braccia tese (cobra). Allunga gli addominali.' },
+      { group:'Busto', name:'Torsione spinale da sdraiata', sets:'2×30" / lato', hold:'30"', note:'Supina, porta un ginocchio piegato dal lato opposto tenendo le spalle a terra e lo sguardo verso l’altro lato.' },
+      { group:'Busto', name:'Inclinazione laterale in piedi', sets:'2×30" / lato', hold:'30"', note:'Braccio sopra la testa, inclina il busto di lato senza ruotarlo né spostare il bacino in avanti.' },
+      { group:'Arti inferiori', name:'Flessori dell’anca in affondo', sets:'2×30" / lato', hold:'30"', note:'Ginocchio posteriore a terra, contrai il gluteo e porta il bacino leggermente in avanti. Utile dopo Hip Thrust e Affondi.' },
+      { group:'Arti inferiori', name:'Gluteo e piriforme (figura 4)', sets:'2×30" / lato', hold:'30"', note:'Supina, appoggia la caviglia sul ginocchio opposto e tira la coscia verso il petto.' },
+      { group:'Arti inferiori', name:'Femorali da sdraiata', sets:'2×30" / lato', hold:'30"', note:'Gamba tesa verso il soffitto, aiutandoti con un elastico o un asciugamano. L’altra gamba resta distesa a terra.' },
+      { group:'Arti inferiori', name:'Quadricipiti in piedi', sets:'2×30" / lato', hold:'30"', note:'Afferra la caviglia portando il tallone verso il gluteo, ginocchia vicine e bacino leggermente in avanti.' },
+      { group:'Arti inferiori', name:'Adduttori (farfalla)', sets:'2×45"', hold:'45"', note:'Seduta, piante dei piedi unite: lascia scendere le ginocchia e inclina leggermente il busto in avanti con la schiena dritta.' },
+      { group:'Arti inferiori', name:'Polpacci al muro', sets:'2×30" / lato', hold:'30"', note:'Mani al muro, gamba dietro tesa con il tallone a terra. Spingi il bacino verso il muro.' }
     ]}
   ];
 
@@ -368,6 +418,11 @@
       pill.setAttribute('data-on', String(d.key === dayKey));
       pill.onclick = function(){ setDay(d.key); };
       wrap.appendChild(pill);
+      if (d.key === dayKey){
+        setTimeout(function(){
+          wrap.scrollLeft = Math.max(0, pill.offsetLeft - wrap.offsetLeft - 16);
+        }, 0);
+      }
     });
   }
 
@@ -406,7 +461,19 @@
     var container = document.getElementById('exercises');
     container.innerHTML = '';
 
+    if (day.intro) container.appendChild(el('div', 'day-intro', day.intro));
+
+    var lastGroup = null;
     day.exercises.forEach(function(ex, i){
+      if (ex.group && ex.group !== lastGroup){
+        lastGroup = ex.group;
+        var gCount = day.exercises.filter(function(e){ return e.group === ex.group; }).length;
+        var gt = el('div', 'group-title');
+        gt.appendChild(el('h3', null, ex.group));
+        if (ex.sub) gt.appendChild(el('span', 'tag', ex.sub));
+        gt.appendChild(el('span', 'sub', gCount + (gCount === 1 ? ' esercizio' : ' esercizi')));
+        container.appendChild(gt);
+      }
       var totalSets = countSets(ex.sets);
       var arr = st.sets[i] || [];
       var isComplete = arr.length >= totalSets && arr.slice(0, totalSets).every(Boolean);
@@ -436,16 +503,19 @@
       var chips = el('div', 'ex-chips');
       chips.appendChild(el('span', 'chip', ex.sets));
 
-      var restBtn = el('button', 'chip rest-btn', '⏱ ' + ex.rest);
+      var timerStr = ex.hold || ex.rest;
+      var timerLabel = (ex.hold ? 'tenuta ' : '') + timerStr;
+      var restBtn = el('button', 'chip rest-btn', '⏱ ' + timerLabel);
       restBtn.type = 'button';
-      (function(exIdx, restStr, btn){
+      restBtn.title = ex.hold ? 'Timer di tenuta' : 'Timer di recupero';
+      (function(exIdx, restStr, btn, label){
         btn.addEventListener('click', function(){
           if (timers[exIdx]){
             clearInterval(timers[exIdx].id);
             delete timers[exIdx];
             btn.setAttribute('data-running', 'false');
             btn.setAttribute('data-done', 'false');
-            btn.innerHTML = '⏱ ' + restStr;
+            btn.innerHTML = '⏱ ' + label;
             return;
           }
           var remaining = parseRestSeconds(restStr);
@@ -463,7 +533,7 @@
               beep();
               setTimeout(function(){
                 btn.setAttribute('data-done', 'false');
-                btn.innerHTML = '⏱ ' + restStr;
+                btn.innerHTML = '⏱ ' + label;
               }, 2500);
             } else {
               btn.innerHTML = fmtTime(remaining);
@@ -471,7 +541,7 @@
           }, 1000);
           timers[exIdx] = { id: id };
         });
-      })(i, ex.rest, restBtn);
+      })(i, timerStr, restBtn, timerLabel);
       chips.appendChild(restBtn);
       card.appendChild(chips);
 
@@ -510,6 +580,9 @@
   }
 
   function render(){
+    var isExtra = (dayKey === 'abs' || dayKey === 'stretch');
+    document.getElementById('rulesBox').style.display = isExtra ? 'none' : '';
+    document.getElementById('cardioBox').style.display = isExtra ? 'none' : '';
     renderDaySelector();
     renderExercises();
     updateProgressBar();
